@@ -81,8 +81,8 @@ const Confetti = ({ active }) => {
 
 const COLOR_STYLES = {
   red: { bg: 'linear-gradient(135deg, #FF6B6B 0%, #EE5A5A 100%)', glow: '#FF6B6B' },
-  blue: { bg: 'linear-gradient(135deg, #4ECDC4 0%, #44A3A0 100%)', glow: '#4ECDC4' },
-  green: { bg: 'linear-gradient(135deg, #95E1D3 0%, #7BC5B8 100%)', glow: '#95E1D3' },
+  blue: { bg: 'linear-gradient(135deg, #5B9BD5 0%, #3A7BBF 100%)', glow: '#5B9BD5' },
+  green: { bg: 'linear-gradient(135deg, #4CAF50 0%, #388E3C 100%)', glow: '#4CAF50' },
   yellow: { bg: 'linear-gradient(135deg, #FFE66D 0%, #F4D35E 100%)', glow: '#FFE66D' },
   wild: { bg: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', glow: '#667eea' }
 };
