@@ -1,0 +1,29 @@
+{
+  "name": "uno-multiplayer-game",
+  "version": "1.0.0",
+  "description": "Multiplayer UNO Card Game - Play with friends online!",
+  "scripts": {
+    "install:all": "cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm start",
+    "heroku-postbuild": "cd client && npm install && npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url"
+  },
+  "keywords": [
+    "uno",
+    "card-game",
+    "multiplayer",
+    "socket.io",
+    "react"
+  ],
+  "author": "Tom",
+  "license": "MIT"
+}
