@@ -7,8 +7,14 @@ const cors = require('cors');
 const app = express();
 app.use(cors());
 
+// Health check endpoint for Railway
+app.get('/health', (req, res) => {
+  res.status(200).json({ status: 'ok' });
+});
+
 // Serve static files from the React build
-app.use(express.static(path.join(__dirname, '../client/build')));
+const buildPath = path.join(__dirname, '../client/build');
+app.use(express.static(buildPath));
 
 const server = http.createServer(app);
 const io = new Server(server, {
@@ -931,7 +937,7 @@ function processBotTurns(code) {
 
 // Catch-all for React routing
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, '../client/build', 'index.html'));
+  res.sendFile(path.join(buildPath, 'index.html'));
 });
 
 const PORT = process.env.PORT || 3001;
